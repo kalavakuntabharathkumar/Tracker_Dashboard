@@ -1,0 +1,4 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS programmes (programme_id TEXT PRIMARY KEY, programme_name TEXT NOT NULL UNIQUE);
+CREATE TABLE IF NOT EXISTS milestones (milestone_id TEXT PRIMARY KEY, programme_id TEXT NOT NULL, programme_name TEXT NOT NULL, milestone TEXT NOT NULL, owner TEXT NOT NULL, status TEXT NOT NULL CHECK(status IN ('Not Started','In Progress','Completed','Blocked')), due_date TEXT NOT NULL, completed_date TEXT, priority TEXT CHECK(priority IN ('Low','Medium','High')), action_notes TEXT, FOREIGN KEY(programme_id) REFERENCES programmes(programme_id));
+CREATE VIEW IF NOT EXISTS milestone_dashboard AS SELECT *, CASE WHEN status!='Completed' AND due_date < date('now') THEN 1 ELSE 0 END AS overdue_flag, CASE WHEN status='Completed' THEN 'Green' WHEN due_date < date('now') THEN 'Red' WHEN julianday(due_date)-julianday('now') <= 7 THEN 'Amber' ELSE 'Green' END AS rag_status FROM milestones;

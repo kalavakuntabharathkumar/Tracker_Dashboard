@@ -1,0 +1,19 @@
+ProgrammeID,ProgrammeName,MilestoneID,Milestone,Owner,Status,DueDate,CompletedDate,Priority,ActionNotes
+PRG-001,Digital Literacy,M-001,Needs assessment completed,Ananya Rao,Completed,2026-10-20,2026-10-19,High,Needs assessment signed off
+PRG-001,Digital Literacy,M-002,Training material draft,Rahul S,In Progress,2026-11-10,2026-11-12,Medium,Review draft with partners
+PRG-001,Digital Literacy,M-003,Pilot cohort enrolled,Ananya Rao,Not Started,2026-11-15,2026-11-19,High,Enrollment list pending
+PRG-002,Livelihoods,M-004,Partner onboarding,Meera K,Completed,2026-10-25,2026-10-24,High,MoU confirmed
+PRG-002,Livelihoods,M-005,Baseline survey,Kiran P,In Progress,2026-11-07,2026-11-10,Medium,Field data collection
+PRG-002,Livelihoods,M-006,Market linkage workshop,Meera K,Not Started,2026-11-21,2026-11-24,High,Venue to confirm
+PRG-003,Health Access,M-007,Clinic mapping,Sanjay V,Completed,2026-10-30,2026-10-30,Low,Map reviewed
+PRG-003,Health Access,M-008,Referral workflow,Sanjay V,In Progress,2026-11-12,2026-11-15,High,Stakeholder feedback
+PRG-003,Health Access,M-009,Awareness sessions,Nisha D,Not Started,2026-11-28,2026-12-01,Medium,Schedule outreach
+PRG-004,Climate Resilience,M-010,Village risk profiles,Farah A,Completed,2026-10-22,2026-10-21,Medium,Profiles approved
+PRG-004,Climate Resilience,M-011,Community planning,Farah A,In Progress,2026-11-09,2026-11-13,High,Meeting notes drafted
+PRG-004,Climate Resilience,M-012,Action plan validation,Dev N,Not Started,2026-11-26,2026-11-30,High,Validation meeting
+PRG-005,Education Quality,M-013,School selection,Irfan M,Completed,2026-10-18,2026-10-17,Low,Selection criteria applied
+PRG-005,Education Quality,M-014,Teacher orientation,Irfan M,In Progress,2026-11-11,2026-11-14,Medium,Confirm attendance
+PRG-005,Education Quality,M-015,Learning assessment,Latha B,Not Started,2026-12-03,2026-12-06,High,Tool preparation
+PRG-006,Youth Engagement,M-016,Youth group formation,Vivek T,Completed,2026-10-26,2026-10-25,Medium,Groups formed
+PRG-006,Youth Engagement,M-017,Mentor roster,Vivek T,In Progress,2026-11-08,2026-11-11,High,Roster review
+PRG-006,Youth Engagement,M-018,Showcase event,Priya J,Not Started,2026-12-05,2026-12-09,Medium,Draft agenda
